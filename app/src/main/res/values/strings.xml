@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Flee Fort</string>
+    <string name="tagline_tactical">TACTICAL FPS ARENA &amp; SKIN ECONOMY</string>
+    <string name="nav_lobby">Lobby</string>
+    <string name="nav_armory">Armory</string>
+    <string name="nav_gacha">Gacha</string>
+    <string name="nav_market">Market</string>
+    <string name="nav_social">Social</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_profile">Profile</string>
+    <string name="deploy_to_fort">DEPLOY TO FORT</string>
+    <string name="local_storage_notice">Local Device Profile • Offline Economy Active</string>
+</resources>

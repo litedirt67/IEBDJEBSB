@@ -1,0 +1,6 @@
+{
+  "name": "Flee Fort",
+  "description": "Tactical FPS arena and weapon skin economy with unique Account IDs, gacha RNG crates, skin warp fusion, timed auctions, buyouts, and direct skin-for-skin trading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
