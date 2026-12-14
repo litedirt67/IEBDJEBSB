@@ -10,6 +10,51 @@ permissions:
   contents: write
 
 jobs:
+  android-kotlin-apk:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Restore Debug Keystore
+        run: |
+          if [ -f debug.keystore.base64 ]; then
+            base64 -d debug.keystore.base64 > debug.keystore
+          else
+            keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Grant Gradle Execute Permission
+        run: chmod +x gradlew
+
+      - name: Build Debug APK
+        run: ./gradlew :app:assembleDebug
+
+      - name: Package Release APK
+        run: |
+          mkdir -p release-artifacts
+          cp app/build/outputs/apk/debug/*.apk release-artifacts/FleeFort-Android.apk
+
+      - name: Upload Android APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: flee-fort-android-apk
+          path: release-artifacts/FleeFort-Android.apk
+          if-no-files-found: error
+
+      - name: Attach APK to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release-artifacts/FleeFort-Android.apk
+
   unity-android-apk:
     name: Build Unity IL2CPP Android
     runs-on: ubuntu-latest
@@ -17,7 +62,20 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Check Unity License Secret
+        id: check_license
+        env:
+          UNITY_LICENSE_CHECK: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          if [ -n "$UNITY_LICENSE_CHECK" ]; then
+            echo "has_license=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_license=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::UNITY_LICENSE secret is not set in GitHub Repository Secrets. Skipping Unity IL2CPP build."
+          fi
+
       - name: Build Unity Android IL2CPP (APK)
+        if: steps.check_license.outputs.has_license == 'true'
         uses: game-ci/unity-builder@v4
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
@@ -31,6 +89,7 @@ jobs:
           buildName: FleeFort-Unity-IL2CPP
 
       - name: Upload Unity IL2CPP Artifact
+        if: steps.check_license.outputs.has_license == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: flee-fort-unity-android-apk
@@ -38,7 +97,7 @@ jobs:
           if-no-files-found: error
 
       - name: Attach Unity Build to GitHub Release
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: steps.check_license.outputs.has_license == 'true' && startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
           files: build/UnityAndroid/**/*.apk
