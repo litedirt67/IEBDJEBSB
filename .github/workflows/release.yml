@@ -40,20 +40,20 @@ jobs:
       - name: Package Release APK
         run: |
           mkdir -p release-artifacts
-          cp app/build/outputs/apk/debug/*.apk release-artifacts/FleeFort-Android.apk
+          cp app/build/outputs/apk/debug/*.apk release-artifacts/demo.apk
 
       - name: Upload Android APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: flee-fort-android-apk
-          path: release-artifacts/FleeFort-Android.apk
+          name: demo-apk
+          path: release-artifacts/demo.apk
           if-no-files-found: error
 
       - name: Attach APK to GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: release-artifacts/FleeFort-Android.apk
+          files: release-artifacts/demo.apk
 
   unity-android-apk:
     name: Build Unity IL2CPP Android
