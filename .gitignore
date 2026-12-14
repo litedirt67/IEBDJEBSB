@@ -27,3 +27,7 @@ UnityProject/[Bb]uilds/
 UnityProject/[Ll]ogs/
 UnityProject/.vs/
 
+# Local chat screenshot attachments
+public/assets/aistudio/
+
+
