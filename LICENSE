@@ -1,0 +1,104 @@
+FLEE FORT PROPRIETARY & SOURCE-AVAILABLE SOFTWARE LICENSE (FF-PSAL v1.0)
+Copyright (c) 2026 Flee Fort Studio (GitHub: litedirt67). All Rights Reserved.
+
+================================================================================
+1. DEFINITIONS
+================================================================================
+"Licensor" refers to the copyright holder and creator of Flee Fort (litedirt67 /
+Flee Fort Studio).
+
+"Software" refers to all source code, Kotlin/Jetpack Compose modules, Unity C#
+scripts, 3D procedural model blueprints, shaders, Room database schemas, build
+configurations, workflows, and documentation contained in this repository.
+
+"Game Assets" refers to all visual artwork, launcher icons, banners, weapon
+models, character operator models, rarity definitions, UI layouts, and branding
+associated with Flee Fort.
+
+"You" (or "Your") refers to an individual or legal entity exercising permissions
+granted under this License.
+
+================================================================================
+2. OWNERSHIP & RESERVATION OF RIGHTS
+================================================================================
+The Software and Game Assets are licensed, not sold. Licensor retains sole and
+exclusive ownership of all worldwide copyright, trade secret, database, visual
+design, and intellectual property rights in and to the Software and Game Assets.
+Any rights not expressly granted to You under this License are strictly
+reserved by Licensor.
+
+================================================================================
+3. PERMITTED EVALUATION & CONTRIBUTION LICENSE
+================================================================================
+Subject to strict compliance with all terms of this License, Licensor grants You
+a limited, non-exclusive, non-transferable, revocable, royalty-free license to:
+  (a) View, clone, and compile the Software locally solely for personal
+      evaluation, educational study, security auditing, or testing; and
+  (b) Submit bug fixes, optimizations, or feature pull requests back to the
+      official upstream repository maintained by Licensor.
+
+================================================================================
+4. STRICT PROHIBITIONS (ANTI-CLONE & ANTI-REUPLOAD CLAUSE)
+================================================================================
+You are EXPRESSLY PROHIBITED from doing any of the following without prior
+written, signed commercial authorization from Licensor:
+  (a) Storefront Redistribution: Compiling, packaging, signing, publishing, or
+      distributing APKs, AABs, or binaries derived from this Software on Google
+      Play, Apple App Store, third-party APK mirrors, or any digital storefront;
+  (b) Commercial Exploitation: Selling, sublicensing, renting, monetizing with
+      ads or in-app purchases, or operating a commercial product using any part
+      of the Software or Game Assets;
+  (c) Rebranding / Asset Ripping: Removing or altering copyright notices,
+      renaming the application to disguise its origin, or extracting weapon
+      skins, character models, gacha/warp mechanics, or 3D engine code for use
+      in competing games or apps;
+  (d) Automated Scraping / Unauthorized Forks: Redistributing modified forks
+      publicly as standalone competing releases.
+
+================================================================================
+5. TRADEMARK & BRAND PROTECTION
+================================================================================
+This License does NOT grant You any right to use the trade names, trademarks,
+service marks, app icons, callsigns, or product names of Licensor, including
+"Flee Fort", "Flee Fort Studio", or associated logos and visual identities.
+
+================================================================================
+6. CONTRIBUTIONS
+================================================================================
+Unless explicitly stated otherwise in writing, any Pull Request or contribution
+intentionally submitted by You to Licensor for inclusion in the Software shall
+be licensed to Licensor on an irrevocable, perpetual, worldwide, royalty-free,
+fully transferable basis, allowing Licensor to incorporate, modify, and
+commercially release such contributions without restriction.
+
+================================================================================
+7. AUTOMATIC TERMINATION
+================================================================================
+Your rights under this License terminate automatically and immediately without
+notice if You breach any term or restriction herein. Upon termination, You must
+immediately cease all use, compilation, and distribution of the Software and
+destroy all copies in Your possession.
+
+================================================================================
+8. DISCLAIMER OF WARRANTY
+================================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. YOU ASSUME ALL
+RISKS ASSOCIATED WITH COMPILING, RUNNING, OR DEPLOYING THE SOFTWARE.
+
+================================================================================
+9. LIMITATION OF LIABILITY
+================================================================================
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, PROFITS, OR BUSINESS INTERRUPTION)
+ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
+
+================================================================================
+10. SEVERABILITY
+================================================================================
+If any provision of this License is held invalid or unenforceable, that provision
+shall be enforced to the maximum extent permissible, and all remaining
+provisions shall remain in full force and effect.
